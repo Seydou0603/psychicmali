@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --calm-50: #f0f7fc;
+  --calm-100: #e0eff9;
+  --calm-500: #1a8cbf;
+  --warm-50: #faf8f5;
+  --warm-100: #f5f0e8;
+}
+
+body {
+  @apply bg-warm-50 text-gray-800 antialiased;
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-lg bg-calm-500 px-6 py-3 text-base font-medium text-white shadow-sm transition hover:bg-calm-600 focus:outline-none focus:ring-2 focus:ring-calm-400 focus:ring-offset-2;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-lg border-2 border-calm-500 bg-transparent px-6 py-3 text-base font-medium text-calm-600 transition hover:bg-calm-50 focus:outline-none focus:ring-2 focus:ring-calm-400 focus:ring-offset-2;
+  }
+  .prose-psychic {
+    @apply max-w-none text-base;
+  }
+  .prose-psychic h1,
+  .prose-psychic h2,
+  .prose-psychic h3 {
+    @apply font-semibold text-gray-800;
+  }
+  .prose-psychic h1 { @apply text-2xl sm:text-3xl; }
+  .prose-psychic h2 { @apply text-xl sm:text-2xl mt-8; }
+  .prose-psychic h3 { @apply text-lg sm:text-xl mt-6; }
+  .prose-psychic p { @apply text-gray-700 leading-relaxed; }
+  .prose-psychic a { @apply text-calm-500 underline hover:text-calm-600; }
+  .prose-psychic ul, .prose-psychic ol { @apply text-gray-700 my-4 pl-6; }
+  .prose-psychic li { @apply my-1; }
+}
